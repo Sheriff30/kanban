@@ -1,0 +1,98 @@
+{
+  "title": "Kanban",
+  "skip": "Skip to the board",
+  "boards": "All boards",
+  "newBoard": "Create New Board",
+  "switch": "Boards",
+  "hide": "Hide Sidebar",
+  "show": "Show the sidebar",
+  "dark": "Dark theme",
+  "addTask": "Add New Task",
+  "boardMenu": "More about this board",
+  "board": {
+    "edit": "Edit Board",
+    "delete": "Delete Board",
+    "empty": "This board is empty. Create a new column to get started.",
+    "addColumn": "Add New Column",
+    "newColumn": "New Column",
+    "failedTitle": "We couldn’t load your boards",
+    "failedHint": "Check your connection and try again.",
+    "retry": "Try again",
+    "none": "You have no boards yet. Create one to get started.",
+    "bring": "Bring in the boards from this browser"
+  },
+  "card": {
+    "subtasks_one": "{{done}} of {{count}} subtask",
+    "subtasks_other": "{{done}} of {{count}} subtasks"
+  },
+  "task": {
+    "menu": "More about this task",
+    "edit": "Edit Task",
+    "delete": "Delete Task",
+    "subtasks": "Subtasks ({{done}} of {{count}})",
+    "status": "Current Status"
+  },
+  "form": {
+    "addTask": "Add New Task",
+    "editTask": "Edit Task",
+    "title": "Title",
+    "titleHint": "e.g. Take coffee break",
+    "description": "Description",
+    "descriptionHint": "e.g. It’s always good to take a break. This 15 minute break will recharge the batteries a little.",
+    "subtasks": "Subtasks",
+    "subtaskHint1": "e.g. Make coffee",
+    "subtaskHint2": "e.g. Drink coffee & smile",
+    "addSubtask": "Add New Subtask",
+    "status": "Status",
+    "create": "Create Task",
+    "save": "Save Changes",
+    "addBoard": "Add New Board",
+    "editBoard": "Edit Board",
+    "name": "Board Name",
+    "nameHint": "e.g. Web Design",
+    "columns": "Board Columns",
+    "columnHint": "e.g. Todo",
+    "addColumn": "Add New Column",
+    "createBoard": "Create New Board",
+    "todo": "Todo",
+    "doing": "Doing",
+    "empty": "Can’t be empty",
+    "used": "Used already",
+    "remove": "Remove {{name}}",
+    "removeBlank": "Remove this line",
+    "close": "Close",
+    "losing_one": "Saving also deletes {{count}} task in the columns you removed.",
+    "losing_other": "Saving also deletes {{count}} tasks in the columns you removed."
+  },
+  "delete": {
+    "board": "Delete this board?",
+    "boardText": "Are you sure you want to delete the ‘{{name}}’ board? This action will remove all columns and tasks and cannot be reversed.",
+    "task": "Delete this task?",
+    "taskText": "Are you sure you want to delete the ‘{{name}}’ task and its subtasks? This action cannot be reversed.",
+    "confirm": "Delete",
+    "cancel": "Cancel"
+  },
+  "drag": {
+    "help": "Press Enter to open the task. Press Space to pick it up, move it with the arrow keys, and press Space again to put it down, or Escape to leave it where it was.",
+    "up": "Picked up {{task}}.",
+    "over": "{{task}} is over {{column}}.",
+    "down": "{{task}} is now in {{column}}.",
+    "cancel": "{{task}} is back where it was."
+  },
+  "toast": {
+    "failed": "That change couldn’t be saved, so it was undone. Check your connection and try again.",
+    "brought": "Your boards are here"
+  },
+  "account": {
+    "guest": "Account: not signed in",
+    "open": "Account of {{name}}",
+    "demo": "You’re trying the demo",
+    "demoHint": "Boards stay in this browser.",
+    "signUp": "Create an account",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "language": "العربية",
+    "reset": "Restore the sample boards",
+    "resetDone": "The sample boards are back"
+  }
+}
