@@ -2,7 +2,7 @@
 
 A task board: columns, tasks and subtasks, dragged into place by mouse, finger or keyboard. In English and Arabic, light and dark.
 
-**Live:** https://LIVE
+**Live:** https://kanban-ten-gilt.vercel.app
 
 ## What it does
 
@@ -24,7 +24,7 @@ A task board: columns, tasks and subtasks, dragged into place by mouse, finger o
 
 ```bash
 pnpm install
-cp .env.example .env   # your Supabase URL and publishable key
+cp .env.example .env   # your own Supabase URL and publishable key
 pnpm dev
 ```
 
