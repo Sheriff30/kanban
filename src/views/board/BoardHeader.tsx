@@ -61,6 +61,9 @@ export const BoardHeader: FC<BoardHeaderProps> = ({ boards, board, isSidebarHidd
               <BoardList boards={boards} currentId={board?.id} onPick={() => setIsListOpen(false)} onNew={handleNew} />
             </div>
             <ThemeSwitch className="ms-4 me-3.25 shrink-0" />
+            <p lang="en" dir="ltr" className="text-fg-muted mt-4 px-4 text-center text-xs">
+              Made with love by Sherif Fouad
+            </p>
           </DialogPrimitive.Content>
         </DialogPrimitive.Portal>
       </DialogPrimitive.Root>

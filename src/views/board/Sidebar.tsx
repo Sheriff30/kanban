@@ -31,6 +31,9 @@ export const Sidebar: FC<SidebarProps> = ({ boards, currentId, onNew, onHide }) 
         <HideIcon className="rtl:-scale-x-100" />
         {t('hide')}
       </button>
+      <p lang="en" dir="ltr" className="text-fg-muted mt-4 px-4 text-center text-xs">
+        Made with love by Sherif Fouad
+      </p>
     </aside>
   );
 };
