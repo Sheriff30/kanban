@@ -121,10 +121,7 @@ export const filterCodecFor = (meta: DataTableFilterMeta): FilterCodec => {
 
 /** Lower-cases and strips Latin accents and Arabic tashkeel so "محمد" matches "مُحَمَّد". */
 const fold = (value: unknown) =>
-  (typeof value === 'string' || typeof value === 'number' ? String(value) : '')
-    .normalize('NFD')
-    .replace(/[̀-ًͯ-ٰٟ]/g, '')
-    .toLowerCase();
+  (typeof value === 'string' || typeof value === 'number' ? String(value) : '').normalize('NFD').replace(/[̀-ًͯ-ٰٟ]/g, '').toLowerCase();
 
 // Loosely typed (`KitFilterFn<any>`) so one fn is assignable to any column's KitFilterFn<TData>.
 

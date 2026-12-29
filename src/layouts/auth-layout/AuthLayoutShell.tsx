@@ -7,9 +7,9 @@ import { LanguageSwitcher, Toaster } from '@components/shared';
 import { Conditional } from '@components/utils';
 
 import { KitLink, useKitNavigate } from '@contexts';
-import { useAppTranslation, useAuth } from '@hooks/shared';
+import { useAuth } from '@hooks/shared';
 
-import { KanbanLogo } from '@assets/icons';
+import { Brand, MadeBy } from '@views/shell';
 import { FULL_ROUTES_PATH } from '@routes';
 
 type AuthLayoutShellProps = {
@@ -22,7 +22,6 @@ type AuthLayoutShellProps = {
 export function AuthLayoutShell({ children, redirectTo }: AuthLayoutShellProps): ReactElement {
   const navigate = useKitNavigate();
   const { isAuthed } = useAuth();
-  const { t } = useAppTranslation('boards');
 
   useEffect(() => {
     if (isAuthed) navigate(redirectTo, { replace: true });
@@ -37,8 +36,8 @@ export function AuthLayoutShell({ children, redirectTo }: AuthLayoutShellProps):
           <LanguageSwitcher />
         </div>
 
-        <KitLink href={FULL_ROUTES_PATH.HOME.INDEX} aria-label={t('title')} className="focus-ring rounded-sm">
-          <KanbanLogo />
+        <KitLink href={FULL_ROUTES_PATH.HOME.INDEX} className="auth-brand focus-ring">
+          <Brand />
         </KitLink>
 
         <Conditional>
@@ -49,9 +48,7 @@ export function AuthLayoutShell({ children, redirectTo }: AuthLayoutShellProps):
           <Conditional.Else>{children}</Conditional.Else>
         </Conditional>
 
-        <p lang="en" dir="ltr" className="text-fg-muted text-center text-sm">
-          Made with love by Sherif Fouad
-        </p>
+        <MadeBy />
       </main>
     </>
   );

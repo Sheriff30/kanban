@@ -1,6 +1,6 @@
 import type { ElementType } from 'react';
 
-import { SquareKanban } from 'lucide-react';
+import { House } from 'lucide-react';
 
 import { blockNav } from '../blocks';
 
@@ -30,9 +30,8 @@ export const FULL_ROUTES_PATH = {
     RESET_PASSWORD: '/reset-password',
     FORGOT_PASSWORD: '/auth/forgot-password',
   },
-  BOARDS: {
-    VIEW: '/board',
-  },
+  PROJECT: '/p/:slug/:view?',
+  JOIN: '/join/:code',
   ROOT: {
     INDEX: '..',
   },
@@ -44,11 +43,11 @@ export const PLAIN_ROUTES = FULL_ROUTES_PATH;
 /** Sidebar and command-palette entries. The label comes from `nav.json` by `id`. */
 const BASE_MENU: AppMenu[] = [
   {
-    id: 'boards',
+    id: 'home',
     path: FULL_ROUTES_PATH.HOME.INDEX,
-    name: 'Boards',
+    name: 'Home',
     group: 'main',
-    icon: SquareKanban,
+    icon: House,
   },
 ];
 

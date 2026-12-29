@@ -21,7 +21,7 @@ import {
 
 const FONTS = `import localFont from 'next/font/local';
 // Served with the app, not fetched by next/font/google at build time: a comment naming it is not a fetch.
-const sans = localFont({ src: '../node_modules/@fontsource-variable/plus-jakarta-sans/files/schibsted-grotesk-latin-wght-normal.woff2' });
+const sans = localFont({ src: '../node_modules/@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2' });
 const arabic = localFont({ src: '../node_modules/@fontsource-variable/alexandria/files/alexandria-arabic-wght-normal.woff2' });
 const mono = localFont({ src: '../node_modules/@fontsource-variable/spline-sans-mono/files/spline-sans-mono-latin-wght-normal.woff2' });`;
 

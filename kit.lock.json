@@ -9,8 +9,8 @@
       "hash": "sha256:bdb03eebb806b63e3f839e04aa955a51eb5e00d387b060fd795c155613d60538"
     },
     "src/lib/constants/index.ts": {
-      "reason": "Exports the invoices' constants",
-      "hash": "sha256:433e74ba36d52b3fa7ad7885fc949ae4cab58338f715123a38bdc505df6dc8be"
+      "reason": "This app's own exports, fonts and home path",
+      "hash": "sha256:a564126f5c93eb3d8f6b551650f0410ea1d8a7b10ec7c1024215ad10b4c32c23"
     },
     "src/lib/contexts/index.ts": {
       "reason": "Exports the shop's products, cart and product texts",
@@ -20,9 +20,13 @@
       "reason": "Exports the currency hook",
       "hash": "sha256:5e3a226cc172a1e6bdecc0807953c6e90752e80e747e89b2e37663c165fbb57b"
     },
+    "src/lib/utils/dataTableFilters.ts": {
+      "reason": "This app's own exports, fonts and home path",
+      "hash": "sha256:fc231285e2f1c67b89abd5505f3410421af1e9721cbef07d8edc8b2de809a14c"
+    },
     "src/lib/utils/index.ts": {
-      "reason": "Exports the invoice helpers",
-      "hash": "sha256:1d2e9bf3006545ddf858aab7b65cb48b81644b51c60f68f08a3168575bd73544"
+      "reason": "This app's own exports, fonts and home path",
+      "hash": "sha256:628891dc2a6d659f395015507b718ee4c62d0f79b73cccc7cb03af910d9b5e15"
     },
     "tests/a11y/demo-session.test.ts": {
       "reason": "Sign-in goes through Supabase, so there is no mock session",
@@ -35,12 +39,12 @@
       "hash": "sha256:37054bfd1043fabde5be1ed7ba2a58edded428eab29bf12582c17dc4e4f1f45a"
     },
     "tests/design-system/target-checks.ts": {
-      "reason": "This app's own fonts and home path",
-      "hash": "sha256:49b5e8cb570d5601a04158bcc69881899e12d2ec50efb738221e7e2dfad27f54"
+      "reason": "This app's own exports, fonts and home path",
+      "hash": "sha256:bd2ce88cf3be13e0f46d991ed5001c3dba512a92c8d117f00dc515e8eca5b0af"
     },
     "tests/design-system/target-gates.test.ts": {
-      "reason": "This app's own fonts and home path",
-      "hash": "sha256:d340ba7c76258e9828cb0907d6a43b4cebf603c1787f74057b55da46ff4340a9"
+      "reason": "This app's own exports, fonts and home path",
+      "hash": "sha256:993acd7e57fb4f838bcb28b2a0e38436dde6fd8b6611b3fcbd1617d3ce923d7a"
     }
   },
   "files": {

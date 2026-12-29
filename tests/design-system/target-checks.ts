@@ -159,7 +159,11 @@ export function checkA11yScript(root: string): string[] {
 }
 
 /** The kit's three families, as packages an app installs: served with the app, never fetched from a font host. */
-export const FONT_PACKAGES = ['plus-jakarta-sans', 'alexandria', 'spline-sans-mono'].map((name) => `@fontsource-variable/${name}`);
+export const FONT_PACKAGES = [
+  '@fontsource-variable/plus-jakarta-sans',
+  '@fontsource-variable/alexandria',
+  '@fontsource-variable/spline-sans-mono',
+];
 
 /**
  * The three approved families load from the app itself: @fontsource-variable imports in a Vite app's index.css, the

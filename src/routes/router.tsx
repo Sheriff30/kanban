@@ -1,14 +1,16 @@
 import { lazy, Suspense } from 'react';
-import { createBrowserRouter } from 'react-router';
+import { createBrowserRouter, type RouteObject } from 'react-router';
 
 import { AppLayout, AuthGuard, AuthLayout, ErrorBoundary } from '@layouts';
 
 import { appBlockRoutes, bareBlockRoutes, BlockErrorElement } from '../blocks';
-import BoardPage from '@pages/board/BoardPage';
+import HomePage from '@pages/home/HomePage';
 
 import { FULL_ROUTES_PATH } from './routes';
 import { NotFound } from './RoutePlaceholders';
 
+const ProjectPage = lazy(() => import('@pages/project/ProjectPage'));
+const JoinPage = lazy(() => import('@pages/join/JoinPage'));
 const LoginPage = lazy(() => import('@pages/auth/LoginPage'));
 
 const ResetPasswordPage = lazy(() => import('@pages/auth/ResetPasswordPage'));
@@ -19,7 +21,7 @@ const ForgotPasswordPage = lazy(() => import('@pages/auth/ForgotPasswordPage'));
 const RouteError = BlockErrorElement ?? ErrorBoundary;
 
 export const router = createBrowserRouter([
-  // The boards: a visitor's demo, or the signed-in person's own.
+  // The app itself: open to visitors, who are guests until they sign up.
   {
     element: <AppLayout />,
     errorElement: (
@@ -28,8 +30,9 @@ export const router = createBrowserRouter([
       </Suspense>
     ),
     children: [
-      { path: FULL_ROUTES_PATH.HOME.INDEX, element: <BoardPage /> },
-      { path: `${FULL_ROUTES_PATH.BOARDS.VIEW}/:boardId`, element: <BoardPage /> },
+      { path: FULL_ROUTES_PATH.HOME.INDEX, element: <HomePage /> },
+      { path: FULL_ROUTES_PATH.PROJECT, element: <ProjectPage /> },
+      { path: FULL_ROUTES_PATH.JOIN, element: <JoinPage /> },
       { element: <AuthGuard />, children: appBlockRoutes },
     ],
   },

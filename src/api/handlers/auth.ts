@@ -29,9 +29,18 @@ export const authApi = {
 
   /** Null when the address has to be confirmed first: Supabase has sent the email. */
   async signUp({ email, password, displayName }: AccountForCreateDto): Promise<Session | null> {
-    const { data, error } = await (
-      await client()
-    ).auth.signUp({
+    const { auth } = await client();
+    // A guest keeps what they have: their account is the same one, with a name and an address.
+    const { data: before } = await auth.getSession();
+    if (before.session?.user.is_anonymous) {
+      const { data: kept, error: refused } = await auth.updateUser(
+        { email, password, data: { display_name: displayName } },
+        { emailRedirectTo: `${window.location.origin}/auth/login` },
+      );
+      if (refused) throw refused;
+      return kept.user.email ? toSession(kept.user) : null;
+    }
+    const { data, error } = await auth.signUp({
       email,
       password,
       options: { data: { display_name: displayName }, emailRedirectTo: `${window.location.origin}/auth/login` },

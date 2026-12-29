@@ -1,5 +1,5 @@
 export * from './Form';
 export * from './DataTable';
 export * from './PaginatedDataTable';
-export * from './Board';
+export * from './Tracker';
 export type { Database } from './database.types';

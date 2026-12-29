@@ -1,3 +1,3 @@
 export * from './auth';
-export * from './demoBoards';
-export * from './boards';
+export * from './session';
+export * from './tracker';

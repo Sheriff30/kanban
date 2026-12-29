@@ -1,9 +1,9 @@
-import type { ComponentProps, FC } from 'react';
+import type { SVGProps } from 'react';
 
-const TickIcon: FC<ComponentProps<'svg'>> = (props) => (
-  <svg width="10" height="8" viewBox="0 0 10 8" fill="currentColor" aria-hidden {...props}>
-    <path stroke="currentColor" strokeWidth="2" fill="none" d="m1.276 3.066 2.756 2.756 5-5" />
-  </svg>
-);
-
-export default TickIcon;
+export default function TickIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg width="13" height="11" viewBox="0 0 13 11" aria-hidden="true" {...props}>
+      <path fill="none" stroke="currentColor" strokeWidth="2" d="M1 5.233L4.522 9 12 1" />
+    </svg>
+  );
+}

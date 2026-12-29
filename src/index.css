@@ -12,7 +12,7 @@
 @import './styles/theme.css';
 @import './styles/utilities.css';
 @import './styles/motion.css';
-@import './app-config/kanban.css';
+@import './app-config/tracker.css';
 
 @custom-variant dark (&:is(.dark *));
 

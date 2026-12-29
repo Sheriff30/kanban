@@ -13,4 +13,4 @@ export * from './schemas';
 export * from './tableFeatures';
 export * from './auth';
 export * from './menu';
-export * from './boards';
+export * from './tracker';
